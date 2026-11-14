@@ -1,0 +1,11 @@
+{
+    "fecha_entrenamiento": "2026-11-13T19:53:54.931233",
+    "modelo": "RandomForestRegressor",
+    "version": "V2",
+    "dataset": "NASA C-MAPSS FD001",
+    "motores_entrenamiento": 80,
+    "motores_validacion": 20,
+    "rmse_validacion": 19.0183650615374,
+    "mae_validacion": 14.046901526433416,
+    "r2_validacion": 0.791898179590279
+}

@@ -1,0 +1,43 @@
+{
+  "fecha": "2026-11-14T00:15:23.752406",
+  "dataset": "NASA C-MAPSS FD001",
+  "modelo": "Random Forest V2",
+  "evaluacion": "último ciclo de 100 motores; RUL real truncado a 125",
+  "referencia_drift": "16527 registros de entrenamiento (archivo X_train_reference_v2.csv)",
+  "intensidades_sigma": [
+    -1.0,
+    -0.5,
+    -0.25,
+    0.0,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "sensores": [
+    "sensor_4",
+    "sensor_9",
+    "sensor_11",
+    "sensor_12",
+    "sensor_14"
+  ],
+  "escenarios": 35,
+  "rmse_baseline": 16.636951248916677,
+  "nasa_score_baseline": 595.8093819515447,
+  "estados": {
+    "NORMAL": 23,
+    "ADVERTENCIA": 11,
+    "CRITICO": 1
+  },
+  "regla_gobernanza_exploratoria": {
+    "drift_inducido": "intensidad distinta de 0 y delta_KS >= 0.30",
+    "critico": "drift inducido y degradación RMSE >= 20%",
+    "advertencia": "drift inducido o degradación RMSE >= 10%"
+  },
+  "limitaciones": [
+    "Los umbrales de esta evaluación son exploratorios y no certificados.",
+    "Perturbaciones sintéticas de sensores: no demuestran Concept Drift real.",
+    "La prueba oficial ya se ha empleado en decisiones previas; no constituye validación independiente nueva.",
+    "El drift estadístico se mide en todos los ciclos del test, pero RMSE y NASA Score en el último ciclo de cada motor.",
+    "La decisión de este experimento no reemplaza la gobernanza registrada en gobernanza_dinamica_v2.json."
+  ]
+}

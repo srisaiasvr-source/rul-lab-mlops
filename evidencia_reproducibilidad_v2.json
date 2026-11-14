@@ -1,0 +1,15 @@
+{
+    "proyecto": "RUL Lab - MLOps",
+    "dataset": "NASA C-MAPSS FD001",
+    "fecha_validacion": "2026-11-13T19:53:59.131057",
+    "modelo": "RandomForestRegressor V2",
+    "tipo_validacion": "Reproduccion del entrenamiento",
+    "predicciones_comparadas": 13096,
+    "diferencia_maxima": 4.263256414560601e-14,
+    "diferencia_media": 2.5318781890840772e-15,
+    "tolerancia_absoluta": 1e-10,
+    "tolerancia_relativa": 1e-10,
+    "predicciones_equivalentes": true,
+    "resultado": "SUPERADA",
+    "observacion": "Consistencia numerica del entrenamiento en el entorno local actual. No constituye validacion externa."
+}

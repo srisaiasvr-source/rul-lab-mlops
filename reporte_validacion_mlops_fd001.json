@@ -1,0 +1,75 @@
+{
+    "proyecto": "Arquitectura MLOps reproducible para mantenimiento predictivo",
+    "dataset": "NASA C-MAPSS FD001",
+    "fecha_reporte": "2026-11-13T15:49:59",
+    "evaluacion_predictiva": {
+        "V1": {
+            "RMSE": 17.555,
+            "MAE": 12.317,
+            "R2": 0.808,
+            "NASA_Score": 987.0
+        },
+        "V2": {
+            "RMSE": 16.637,
+            "MAE": 12.641,
+            "R2": 0.828,
+            "NASA_Score": 595.8
+        },
+        "metodologia": "Evaluacion sobre el ultimo ciclo de 100 motores de prueba"
+    },
+    "data_drift": {
+        "tipo": "Perturbacion artificial de sensores",
+        "escenarios": [
+            {
+                "sensor": "sensor_11",
+                "intensidad": -1.0,
+                "degradacion_v1_pct": 24.1988,
+                "degradacion_v2_pct": 3.302,
+                "mejora_v2_pp": 20.8968
+            },
+            {
+                "sensor": "sensor_9",
+                "intensidad": 1.0,
+                "degradacion_v1_pct": 33.977,
+                "degradacion_v2_pct": -0.7785,
+                "mejora_v2_pp": 34.7555
+            }
+        ],
+        "reduccion_media_degradacion_pp": 27.8261
+    },
+    "decision_mlops": {
+        "fecha_evaluacion": "2026-11-13T15:49:59",
+        "dataset": "NASA C-MAPSS FD001",
+        "modelo_actual": "V1",
+        "modelo_candidato": "V2",
+        "rmse_v1": 17.555,
+        "rmse_v2": 16.637,
+        "r2_v1": 0.808,
+        "r2_v2": 0.828,
+        "escenarios_comparados": 2,
+        "reduccion_media_degradacion_pp": 27.8261,
+        "criterios": {
+            "mejora_rmse": true,
+            "mejora_r2": true,
+            "mejora_robustez": true
+        },
+        "decision": "CANDIDATO A PROMOCION",
+        "validacion_independiente": "PENDIENTE",
+        "despliegue_produccion": "NO AUTORIZADO"
+    },
+    "entorno": {
+        "python": "3.11.9",
+        "scikit_learn": "1.9.1",
+        "shap": "0.51.0",
+        "streamlit": "1.67.0",
+        "pandas": "2.3.3",
+        "numpy": "2.4.6"
+    },
+    "limitaciones": [
+        "Evaluacion limitada al dataset FD001",
+        "Solo dos escenarios de perturbacion",
+        "No se ha demostrado Concept Drift real",
+        "Validacion independiente pendiente",
+        "Despliegue productivo no autorizado"
+    ]
+}

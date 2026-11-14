@@ -1,0 +1,34 @@
+{
+  "fecha": "2026-11-14T00:08:26.348486",
+  "dataset": "NASA C-MAPSS FD001",
+  "unidad_evaluacion": "último ciclo de cada motor",
+  "motores": 100,
+  "objetivo": "RUL oficial truncado a 125 ciclos",
+  "metricas": [
+    {
+      "Modelo": "V1",
+      "Motores": 100,
+      "RMSE": 17.555327561101596,
+      "MAE": 12.317171725510645,
+      "R2": 0.8080853334552363,
+      "Sobreestima_motores": 57,
+      "Subestima_motores": 43
+    },
+    {
+      "Modelo": "V2",
+      "Motores": 100,
+      "RMSE": 16.636951248916674,
+      "MAE": 12.640520306637807,
+      "R2": 0.8276394865337083,
+      "Sobreestima_motores": 57,
+      "Subestima_motores": 43
+    }
+  ],
+  "mejora_rmse_v2_pct": 5.231325413829497,
+  "limitaciones": [
+    "El conjunto test oficial se ha utilizado en análisis previos y no constituye validación independiente adicional.",
+    "Los escenarios de drift son perturbaciones artificiales, no concept drift observado.",
+    "Un resultado global favorable no elimina errores individuales ni certifica seguridad aeronáutica.",
+    "Verificar compatibilidad de versiones scikit-learn al cargar modelos serializados."
+  ]
+}

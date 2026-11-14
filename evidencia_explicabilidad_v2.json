@@ -1,0 +1,38 @@
+{
+    "modelo": "RandomForest V2",
+    "dataset": "NASA C-MAPSS FD001",
+    "version_shap": "0.51.0",
+    "muestra_global": 100,
+    "motor_explicado": 50,
+    "ciclo_explicado": 74,
+    "prediccion_rul": 108.19809523809525,
+    "valor_base_shap": 86.87284332708094,
+    "suma_valores_shap": 21.325251911014007,
+    "prediccion_reconstruida": 108.19809523809495,
+    "diferencia_absoluta": 2.984279490192421e-13,
+    "reconstruccion_correcta": true,
+    "variables": [
+        "op_setting_1",
+        "op_setting_2",
+        "sensor_2",
+        "sensor_3",
+        "sensor_4",
+        "sensor_6",
+        "sensor_7",
+        "sensor_8",
+        "sensor_9",
+        "sensor_11",
+        "sensor_12",
+        "sensor_13",
+        "sensor_14",
+        "sensor_15",
+        "sensor_17",
+        "sensor_20",
+        "sensor_21"
+    ],
+    "graficos": [
+        "01_shap_bar_global_v2.png",
+        "02_shap_beeswarm_global_v2.png",
+        "03_shap_waterfall_motor50_v2.png"
+    ]
+}

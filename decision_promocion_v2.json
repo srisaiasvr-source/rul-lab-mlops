@@ -1,0 +1,20 @@
+{
+    "fecha_evaluacion": "2026-11-13T15:47:36",
+    "dataset": "NASA C-MAPSS FD001",
+    "modelo_actual": "V1",
+    "modelo_candidato": "V2",
+    "rmse_v1": 17.555,
+    "rmse_v2": 16.637,
+    "r2_v1": 0.808,
+    "r2_v2": 0.828,
+    "escenarios_comparados": 2,
+    "reduccion_media_degradacion_pp": 27.8261,
+    "criterios": {
+        "mejora_rmse": true,
+        "mejora_r2": true,
+        "mejora_robustez": true
+    },
+    "decision": "CANDIDATO A PROMOCION",
+    "validacion_independiente": "PENDIENTE",
+    "despliegue_produccion": "NO AUTORIZADO"
+}

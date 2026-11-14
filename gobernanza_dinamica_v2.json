@@ -1,0 +1,41 @@
+{
+    "fecha": "2026-11-13T19:55:30.632922",
+    "modelo": "V2",
+    "dataset_evaluacion": "NASA_CMAPSS_FD001",
+    "motores_test": 100,
+    "politica": {
+        "max_deterioro_mae_pct": 5.0
+    },
+    "metricas_oficiales": {
+        "V1": {
+            "modelo": "V1",
+            "motores": 100,
+            "rmse": 17.555327561101596,
+            "mae": 12.317171725510645,
+            "r2": 0.8080853334552363
+        },
+        "V2": {
+            "modelo": "V2",
+            "motores": 100,
+            "rmse": 16.636951248916677,
+            "mae": 12.640520306637807,
+            "r2": 0.8276394865337082
+        }
+    },
+    "mejora_rmse_pct": 5.2313254138294765,
+    "deterioro_mae_pct": 2.6251852968604794,
+    "criterios_rendimiento": {
+        "rmse_mejora": true,
+        "r2_mejora": true,
+        "mae_dentro_tolerancia": true
+    },
+    "cumple_rendimiento": true,
+    "reproducibilidad": true,
+    "escenarios_drift": 5,
+    "escenarios_criticos": 1,
+    "escenarios_advertencia": 4,
+    "revision_advertencias_drift": "PENDIENTE",
+    "decision": "BLOQUEADO POR DRIFT CRITICO",
+    "validacion_independiente": "PENDIENTE",
+    "despliegue_produccion": "NO AUTORIZADO"
+}

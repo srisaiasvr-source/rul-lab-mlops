@@ -1,0 +1,29 @@
+{
+    "dataset": "NASA C-MAPSS FD001",
+    "modelo": "V2",
+    "seed": 42,
+    "motores_entrenamiento": 80,
+    "motores_validacion": 20,
+    "filas_referencia": 16527,
+    "variables": [
+        "op_setting_1",
+        "op_setting_2",
+        "sensor_2",
+        "sensor_3",
+        "sensor_4",
+        "sensor_6",
+        "sensor_7",
+        "sensor_8",
+        "sensor_9",
+        "sensor_11",
+        "sensor_12",
+        "sensor_13",
+        "sensor_14",
+        "sensor_15",
+        "sensor_17",
+        "sensor_20",
+        "sensor_21"
+    ],
+    "origen": "80 motores de entrenamiento V2",
+    "archivo": "X_train_reference_v2.csv"
+}

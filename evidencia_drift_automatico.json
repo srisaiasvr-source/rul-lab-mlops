@@ -1,0 +1,83 @@
+{
+    "dataset": "NASA C-MAPSS FD001",
+    "modelo": "V2",
+    "fecha": "2026-11-13T19:54:09.080023",
+    "tipo": "Simulacion controlada de Data Drift",
+    "resultados": [
+        {
+            "sensor": "sensor_9",
+            "intensidad": 1.0,
+            "ks_original": 0.12303085038942763,
+            "ks_perturbado": 0.6400618890640772,
+            "wasserstein_original": 6.656816998638572,
+            "wasserstein_perturbado": 18.988880547366445,
+            "delta_ks": 0.5170310386746496,
+            "delta_wasserstein": 12.332063548727874,
+            "drift_incrementado": true,
+            "rmse_original": 17.990863937219732,
+            "rmse_perturbado": 18.116036377906262,
+            "variacion_rmse_pct": 0.6957555852977778,
+            "estado": "ADVERTENCIA"
+        },
+        {
+            "sensor": "sensor_11",
+            "intensidad": -1.0,
+            "ks_original": 0.20698377110017008,
+            "ks_perturbado": 0.6014341815445812,
+            "wasserstein_original": 0.12306065486997289,
+            "wasserstein_perturbado": 0.3896048438128463,
+            "delta_ks": 0.3944504104444111,
+            "delta_wasserstein": 0.26654418894287346,
+            "drift_incrementado": true,
+            "rmse_original": 17.990863937219732,
+            "rmse_perturbado": 17.926229463562226,
+            "variacion_rmse_pct": -0.35926275626924914,
+            "estado": "ADVERTENCIA"
+        },
+        {
+            "sensor": "sensor_4",
+            "intensidad": 1.0,
+            "ks_original": 0.2085624062940047,
+            "ks_perturbado": 0.29939417363320137,
+            "wasserstein_original": 4.15000442760424,
+            "wasserstein_perturbado": 4.876630271035628,
+            "delta_ks": 0.09083176733919668,
+            "delta_wasserstein": 0.7266258434313881,
+            "drift_incrementado": true,
+            "rmse_original": 17.990863937219732,
+            "rmse_perturbado": 21.029597950708865,
+            "variacion_rmse_pct": 16.890428520236657,
+            "estado": "ADVERTENCIA"
+        },
+        {
+            "sensor": "sensor_14",
+            "intensidad": 1.0,
+            "ks_original": 0.1164993463797176,
+            "ks_perturbado": 0.6191004749304363,
+            "wasserstein_original": 5.221891457792598,
+            "wasserstein_perturbado": 17.092742842696975,
+            "delta_ks": 0.5026011285507187,
+            "delta_wasserstein": 11.870851384904377,
+            "drift_incrementado": true,
+            "rmse_original": 17.990863937219732,
+            "rmse_perturbado": 33.508820114174924,
+            "variacion_rmse_pct": 86.25464697585447,
+            "estado": "CRITICO"
+        },
+        {
+            "sensor": "sensor_12",
+            "intensidad": -1.0,
+            "ks_original": 0.1977154319846619,
+            "ks_perturbado": 0.2999925909358666,
+            "wasserstein_original": 0.3309015626546058,
+            "wasserstein_perturbado": 0.40424142817387254,
+            "delta_ks": 0.1022771589512047,
+            "delta_wasserstein": 0.07333986551926674,
+            "drift_incrementado": true,
+            "rmse_original": 17.990863937219732,
+            "rmse_perturbado": 21.20239848323126,
+            "variacion_rmse_pct": 17.8509189843155,
+            "estado": "ADVERTENCIA"
+        }
+    ]
+}

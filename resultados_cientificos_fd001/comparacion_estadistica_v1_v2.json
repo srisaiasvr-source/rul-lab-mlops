@@ -1,0 +1,64 @@
+{
+  "dataset": "NASA C-MAPSS FD001",
+  "unidad": "100 motores; último ciclo; RUL truncado a 125",
+  "semilla": 42,
+  "replicas_bootstrap": 10000,
+  "metodo": "Bootstrap pareado por motor, percentiles 2.5 y 97.5",
+  "NASA_Score": "sum(exp(-error/13)-1 si error<0; exp(error/10)-1 si error>=0)",
+  "V1": {
+    "RMSE": 17.555327561101596,
+    "MAE": 12.317171725510645,
+    "NASA_Score_total": 986.9537803445024,
+    "sobreestimaciones": 57,
+    "sobreestimaciones_mayores_20": 14,
+    "sobreestimaciones_mayores_30": 7,
+    "magnitud_media_sobreestimacion": 14.056865968852739,
+    "error_maximo_positivo": 54.48713356861715
+  },
+  "V2": {
+    "RMSE": 16.636951248916674,
+    "MAE": 12.640520306637802,
+    "NASA_Score_total": 595.8093819515444,
+    "sobreestimaciones": 57,
+    "sobreestimaciones_mayores_20": 15,
+    "sobreestimaciones_mayores_30": 4,
+    "magnitud_media_sobreestimacion": 13.567666125541125,
+    "error_maximo_positivo": 47.41979166666664
+  },
+  "diferencias_V2_menos_V1": [
+    {
+      "Indicador_V2_menos_V1": "RMSE",
+      "Diferencia_observada": -0.9183763121849218,
+      "IC95_inferior": -2.5575696587587466,
+      "IC95_superior": 0.7305664459384644,
+      "IC95_excluye_cero": false
+    },
+    {
+      "Indicador_V2_menos_V1": "MAE",
+      "Diferencia_observada": 0.32334858112715636,
+      "IC95_inferior": -0.8555640255136485,
+      "IC95_superior": 1.47212809924021,
+      "IC95_excluye_cero": false
+    },
+    {
+      "Indicador_V2_menos_V1": "NASA_Score_medio",
+      "Diferencia_observada": -3.9114439839295803,
+      "IC95_inferior": -8.29095487355547,
+      "IC95_superior": -0.4478583810625769,
+      "IC95_excluye_cero": true
+    },
+    {
+      "Indicador_V2_menos_V1": "sobreestimacion_mayor_20_pct",
+      "Diferencia_observada": 1.0,
+      "IC95_inferior": -4.000000000000001,
+      "IC95_superior": 6.000000000000001,
+      "IC95_excluye_cero": false
+    }
+  ],
+  "advertencias": [
+    "Los IC son exploratorios y no corrigen selección de modelos previa con el test.",
+    "La exclusión del cero no equivale a validación externa ni certificación aeronáutica.",
+    "El NASA Score es suma sobre 100 motores y penaliza más la sobreestimación.",
+    "RUL truncado a 125: comparar solo con experimentos que utilicen el mismo protocolo."
+  ]
+}

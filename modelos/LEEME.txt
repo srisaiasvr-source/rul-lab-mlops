@@ -1,0 +1,5 @@
+Copia en esta carpeta los siguientes archivos generados POR TI en Google Colab:
+modelo_rul_fd001_v1.pkl
+features_fd001_v1.pkl
+
+No utilices .pkl descargados de fuentes no confiables.

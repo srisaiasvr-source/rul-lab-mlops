@@ -1,0 +1,21 @@
+{
+    "pipeline": "MLOps FD001",
+    "inicio": "2026-11-13T19:53:36.852850",
+    "fin": "2026-11-13T19:55:40.392917",
+    "estado": "COMPLETADO",
+    "pasos_ejecutados": [
+        "Reproduccion del entrenamiento V2",
+        "Validacion de reproducibilidad",
+        "Evaluacion oficial NASA FD001",
+        "Generacion de referencia de entrenamiento V2",
+        "Monitoreo automatico de Data Drift",
+        "Generacion de explicabilidad SHAP V2",
+        "Validacion de gobernanza historica",
+        "Evaluacion de gobernanza dinamica",
+        "Generacion del manifiesto de reproducibilidad",
+        "Registro de experimento en MLflow"
+    ],
+    "pasos_pendientes": [],
+    "promocion_automatica": false,
+    "fin_etapas_tecnicas": "2026-11-13T19:55:36.248511"
+}

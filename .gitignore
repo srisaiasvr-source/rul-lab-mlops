@@ -1,0 +1,29 @@
+﻿.venv/
+.venv_v1/
+__pycache__/
+*.pyc
+.git/
+mlartifacts/
+mlflow.db
+.streamlit/secrets.toml
+*.npy
+modelos/modelo_rul_fd001_v2.pkl
+modelos/modelo_rul_fd001_v2_reproducido.pkl
+
+# Modelos grandes y respaldos
+modelos/modelo_rul_fd001_v2*.pkl
+modelos/*respaldo*.pkl
+
+# Archivos temporales
+__pycache__/
+*.pyc
+.venv/
+.venv_v1/
+*.log
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Artefactos locales
+mlartifacts/
+mlflow.db

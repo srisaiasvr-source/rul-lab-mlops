@@ -1,0 +1,210 @@
+{
+    "proyecto": "RUL Lab - MLOps",
+    "dataset": "NASA C-MAPSS FD001",
+    "fecha": "2026-11-13T19:55:34.563827",
+    "entorno": {
+        "python": "3.11.9",
+        "ejecutable_python": "C:\\Users\\isaia\\Downloads\\RUL_Lab_Web_Local\\rul_local_web\\.venv\\Scripts\\python.exe",
+        "sistema_operativo": "Windows-10-10.0.26200-SP0",
+        "numpy": "2.4.6",
+        "pandas": "2.3.3",
+        "scikit_learn": "1.9.1",
+        "mlflow": "3.18.0",
+        "joblib": "1.6.0"
+    },
+    "protocolo": {
+        "entrenamiento": "80 motores",
+        "validacion": "20 motores",
+        "test_oficial": "100 motores, ultimo ciclo",
+        "rul_max": 125,
+        "seed": 42
+    },
+    "gobernanza": {
+        "promocion_automatica": false,
+        "despliegue_produccion": "NO AUTORIZADO"
+    },
+    "archivos": {
+        "datos": {
+            "train_FD001.txt": {
+                "existe": true,
+                "tamano_bytes": 3515356,
+                "sha256": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8"
+            },
+            "test_FD001.txt": {
+                "existe": true,
+                "tamano_bytes": 2228855,
+                "sha256": "3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851"
+            },
+            "RUL_FD001.txt": {
+                "existe": true,
+                "tamano_bytes": 429,
+                "sha256": "a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca"
+            },
+            "X_train_reference.csv": {
+                "existe": true,
+                "tamano_bytes": 1970311,
+                "sha256": "ed3f3a0972898b182cef77dae4e2665188b51abf49d3c8be601ceab1eafc88f8"
+            },
+            "X_train_reference_v2.csv": {
+                "existe": true,
+                "tamano_bytes": 1986839,
+                "sha256": "19a8ae49c5d0869905b008eb4d269323f341107965eec49e98b30f0f4a55833e"
+            }
+        },
+        "modelos": {
+            "modelos/modelo_rul_fd001_v1.pkl": {
+                "existe": true,
+                "tamano_bytes": 38718529,
+                "sha256": "a295fa4d1f3357d69f9bebfdbf178c8bd7187eb571e332f6968a16a685d0b3de"
+            },
+            "modelos/modelo_rul_fd001_v2.pkl": {
+                "existe": true,
+                "tamano_bytes": 249828129,
+                "sha256": "a96896229a0173faf9ae06866f62a405d10f5d29c1185699411f8381e5cc4c1f"
+            },
+            "modelos/modelo_rul_fd001_v2_reproducido.pkl": {
+                "existe": true,
+                "tamano_bytes": 249828129,
+                "sha256": "a96896229a0173faf9ae06866f62a405d10f5d29c1185699411f8381e5cc4c1f"
+            },
+            "modelos/features_fd001_v1.pkl": {
+                "existe": true,
+                "tamano_bytes": 219,
+                "sha256": "340e76d9f066ca5bd0f78b2996c35ccc92b68565650d83b429f4254ef0a2c6d1"
+            },
+            "modelos/features_fd001_v2.pkl": {
+                "existe": true,
+                "tamano_bytes": 219,
+                "sha256": "340e76d9f066ca5bd0f78b2996c35ccc92b68565650d83b429f4254ef0a2c6d1"
+            },
+            "modelos/features_fd001_v2_reproducido.pkl": {
+                "existe": true,
+                "tamano_bytes": 219,
+                "sha256": "340e76d9f066ca5bd0f78b2996c35ccc92b68565650d83b429f4254ef0a2c6d1"
+            }
+        },
+        "scripts": {
+            "reproducir_entrenamiento_v2.py": {
+                "existe": true,
+                "tamano_bytes": 3607,
+                "sha256": "7801e6790125c8174d2604963ec1c2a5e5e0780e3d2390f27be3e090dcd394bf"
+            },
+            "comparar_reproduccion_v2.py": {
+                "existe": true,
+                "tamano_bytes": 2562,
+                "sha256": "ad50d2722f6413c10187f5d1094fab731d5458756b344962f8a075148bd76d4e"
+            },
+            "evaluar_modelos_test_oficial.py": {
+                "existe": true,
+                "tamano_bytes": 2839,
+                "sha256": "1b8ab36bc51fd5bb03be8bf8f58969e8e75e0347836d85e7f1bc994dd9463f84"
+            },
+            "generar_referencia_v2.py": {
+                "existe": true,
+                "tamano_bytes": 1603,
+                "sha256": "083ed4a434e4b3a94c5f8d8c911ec165ffa7dd61472c6a05ce2528c222aa117b"
+            },
+            "monitorear_drift.py": {
+                "existe": true,
+                "tamano_bytes": 4270,
+                "sha256": "5b9310309041564ce88f01701e66bc7a52463c5d19d1b17cca12fbe824f79c63"
+            },
+            "validar_promocion.py": {
+                "existe": true,
+                "tamano_bytes": 1764,
+                "sha256": "bc57e72b30e29c45e8302bc0b159a0194a9e37b2ce60a05cce5e436c292c35f3"
+            },
+            "evaluar_gobernanza_dinamica.py": {
+                "existe": true,
+                "tamano_bytes": 4458,
+                "sha256": "28d3b7a224d1053d97d63f1dbb52c782e2739d81d184212ce65c534ff787e9bc"
+            },
+            "generar_manifiesto.py": {
+                "existe": true,
+                "tamano_bytes": 4316,
+                "sha256": "36cb445bd65a2e7a7ac07eeab30a4cf5850fc99f9a7985a16ec5608b3c4e5994"
+            },
+            "registrar_experimento_mlflow.py": {
+                "existe": true,
+                "tamano_bytes": 3653,
+                "sha256": "ea43040f95c64df2e851f0d9e1db370107070995371ddf5c1fc6eac6c6e73a30"
+            },
+            "generar_explicabilidad_v2.py": {
+                "existe": true,
+                "tamano_bytes": 3853,
+                "sha256": "36ff5d2909039d61e4ffc0f20425eee8b5e9b01efd6fa3e54192ae3b51a78d16"
+            }
+        },
+        "evidencias": {
+            "metricas_entrenamiento_v2.json": {
+                "existe": true,
+                "tamano_bytes": 352,
+                "sha256": "9bbb107fd56cc180501aa17b48f22d8b87f84633eac0d08300741ea8300dcccf"
+            },
+            "comparacion_test_oficial_fd001.json": {
+                "existe": true,
+                "tamano_bytes": 531,
+                "sha256": "001ea308b053ec849db47c47b62423652c8f78124c406022e27f0171fb245064"
+            },
+            "comparacion_modelos_validacion.json": {
+                "existe": true,
+                "tamano_bytes": 557,
+                "sha256": "12b9a36d9d28628024d24321fe722202ece0bef1753d30875ec05a144ea8e578"
+            },
+            "evidencia_reproducibilidad_v2.json": {
+                "existe": true,
+                "tamano_bytes": 635,
+                "sha256": "857102f3c34ed6c070ae287085180974b54876dea4f95d694327d9aa6fd51e98"
+            },
+            "evidencia_drift_automatico.json": {
+                "existe": true,
+                "tamano_bytes": 3378,
+                "sha256": "bd541ca20e1dfd3a5f270ad007a612502308b41f0ae2e6bac37900926a4c5187"
+            },
+            "decision_promocion_v2.json": {
+                "existe": true,
+                "tamano_bytes": 554,
+                "sha256": "d1909c6f20beea55f26fe274b1fa00048079c2f1c401d2ce3c57416062f32bf0"
+            },
+            "evidencia_referencia_v2.json": {
+                "existe": true,
+                "tamano_bytes": 669,
+                "sha256": "57443b97ef5a6fb118b074bfbb483e019337bf55c8ff80aaa8fdbcc10dea0df1"
+            },
+            "evidencia_explicabilidad_v2.json": {
+                "existe": true,
+                "tamano_bytes": 1015,
+                "sha256": "151369aa44de79e38a7eeff0657867a38e37f813bfd7a4a523dbf2ece75816d2"
+            },
+            "gobernanza_dinamica_v2.json": {
+                "existe": true,
+                "tamano_bytes": 1229,
+                "sha256": "7abf0a66e48c9a64a86bb7344781da706d27fd19e55ff441a7c525988f657e2e"
+            }
+        },
+        "graficos_shap": {
+            "evidencias_shap_v2/01_shap_bar_global_v2.png": {
+                "existe": true,
+                "tamano_bytes": 119197,
+                "sha256": "426138445809be8a76bfda6d9833c4b91a1af07df62c1a8e21964bda03a5a620"
+            },
+            "evidencias_shap_v2/02_shap_beeswarm_global_v2.png": {
+                "existe": true,
+                "tamano_bytes": 185481,
+                "sha256": "f53966547904bce63435952fbe34dc132347a2a2c30634b74bea2eb6bb0e7073"
+            },
+            "evidencias_shap_v2/03_shap_waterfall_motor50_v2.png": {
+                "existe": true,
+                "tamano_bytes": 182320,
+                "sha256": "84fbe535f4331bd606b59745e2f0ba1ed4eb53b21880e07bcdd9caa9d2c66633"
+            }
+        },
+        "dependencias": {
+            "requirements_lock.txt": {
+                "existe": true,
+                "tamano_bytes": 1916,
+                "sha256": "aceb79e7615a3c1b50c1e159feb5dd1d3624a94f8d5877c5fbd530c70b8104a1"
+            }
+        }
+    }
+}
