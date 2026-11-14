@@ -1,4 +1,4 @@
-[theme]
+﻿[theme]
 primaryColor = "#2463BE"
 backgroundColor = "#FCFDFE"
 secondaryBackgroundColor = "#EEF3FC"
@@ -6,7 +6,5 @@ textColor = "#17243A"
 font = "sans serif"
 
 [server]
-address = "127.0.0.1"
-port = 8501
-headless = false
+headless = true
 maxUploadSize = 200
