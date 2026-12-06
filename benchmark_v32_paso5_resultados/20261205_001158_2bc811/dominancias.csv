@@ -1,0 +1,57 @@
+﻿alcance,analisis,dominador,dominado
+rf,precision_robustez,RF V3 multisensor 0.25,RF optimizado
+rf,precision_robustez,RF V3 multisensor 0.25,RF base
+rf,precision_robustez,RF optimizado,RF base
+rf,precision_robustez,RF V3 multisensor 0.25,RF optimizado + V2
+rf,precision_robustez,RF optimizado,RF optimizado + V2
+rf,precision_robustez,RF base,RF optimizado + V2
+rf,precision_robustez,RF V3 multisensor 0.25,RF aumento V2
+rf,precision_robustez,RF optimizado,RF aumento V2
+rf,precision_robustez,RF base,RF aumento V2
+rf,precision_robustez,RF V3 multisensor 0.50,RF aumento V2
+rf,precision_robustez,RF optimizado + V2,RF aumento V2
+rf,precision_riesgo_robustez,RF optimizado,RF optimizado + V2
+rf,precision_riesgo_robustez,RF base,RF optimizado + V2
+rf,precision_riesgo_robustez,RF optimizado,RF aumento V2
+rf,precision_riesgo_robustez,RF base,RF aumento V2
+rf,criterios_v31,RF optimizado,RF optimizado + V2
+rf,criterios_v31,RF base,RF optimizado + V2
+rf,criterios_v31,RF optimizado,RF aumento V2
+rf,criterios_v31,RF base,RF aumento V2
+rf,estres_simultaneo,RF V3 multisensor 0.25,RF optimizado
+rf,estres_simultaneo,RF V3 multisensor 0.25,RF base
+rf,estres_simultaneo,RF optimizado,RF base
+rf,estres_simultaneo,RF V3 multisensor 0.50,RF aumento V2
+rf,estres_simultaneo,RF optimizado + V2,RF aumento V2
+ampliado,precision_robustez,RF V3 multisensor 0.25,RF optimizado
+ampliado,precision_robustez,RF V3 multisensor 0.25,RF base
+ampliado,precision_robustez,RF optimizado,RF base
+ampliado,precision_robustez,XGBoost,RF base
+ampliado,precision_robustez,Gradient Boosting,RF base
+ampliado,precision_robustez,RF V3 multisensor 0.25,RF optimizado + V2
+ampliado,precision_robustez,RF optimizado,RF optimizado + V2
+ampliado,precision_robustez,RF base,RF optimizado + V2
+ampliado,precision_robustez,XGBoost,RF optimizado + V2
+ampliado,precision_robustez,Gradient Boosting,RF optimizado + V2
+ampliado,precision_robustez,RF V3 multisensor 0.25,RF aumento V2
+ampliado,precision_robustez,RF optimizado,RF aumento V2
+ampliado,precision_robustez,RF base,RF aumento V2
+ampliado,precision_robustez,RF V3 multisensor 0.50,RF aumento V2
+ampliado,precision_robustez,RF optimizado + V2,RF aumento V2
+ampliado,precision_robustez,XGBoost,RF aumento V2
+ampliado,precision_robustez,Gradient Boosting,RF aumento V2
+ampliado,precision_robustez,RF V3 multisensor 0.25,XGBoost
+ampliado,precision_robustez,RF V3 multisensor 0.25,Gradient Boosting
+ampliado,precision_robustez,RF optimizado,Gradient Boosting
+ampliado,precision_robustez,XGBoost,Gradient Boosting
+ampliado,precision_robustez,RF V3 multisensor 0.50,Regresión lineal
+ampliado,precision_riesgo_robustez,RF optimizado,RF optimizado + V2
+ampliado,precision_riesgo_robustez,RF base,RF optimizado + V2
+ampliado,precision_riesgo_robustez,XGBoost,RF optimizado + V2
+ampliado,precision_riesgo_robustez,RF optimizado,RF aumento V2
+ampliado,precision_riesgo_robustez,RF base,RF aumento V2
+ampliado,criterios_v31,RF optimizado,RF optimizado + V2
+ampliado,criterios_v31,RF base,RF optimizado + V2
+ampliado,criterios_v31,XGBoost,RF optimizado + V2
+ampliado,criterios_v31,RF optimizado,RF aumento V2
+ampliado,criterios_v31,RF base,RF aumento V2

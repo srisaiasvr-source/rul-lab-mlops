@@ -1,4 +1,4 @@
-﻿.venv/
+.venv/
 .venv_v1/
 __pycache__/
 *.pyc
@@ -27,3 +27,9 @@ __pycache__/
 # Artefactos locales
 mlartifacts/
 mlflow.db
+
+# RUL Lab V3.3
+.venv_benchmark/
+*.bak
+*.bak_*
+mlruns/

@@ -1,0 +1,6 @@
+
+
+# Preservar evidencias cientificas
+benchmark*_resultados/** -text
+reproduccion_desde_cero/** -text
+procedencia_publica_v33.json -text

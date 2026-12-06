@@ -1,0 +1,21 @@
+{
+  "fuente": "benchmark_v31_resultados/20261204_232712_7791cb",
+  "fuente_id": "20261204_232712_7791cb",
+  "sha256_ranking": "45adbb1474f60a54c8d097689335550d257b1accfd08d1981663a7a563362cea",
+  "sha256_manifiesto": "cab6c1d635068855f158158b27e27c1123246073c0aabb988b1f540da3e8547f",
+  "sha256_codigo": "2113272f08ba9d99a6ca3fa891695d818020b505d985e06f665a973569dbf60e",
+  "fecha_utc": "2026-12-05T04:43:36.522465+00:00",
+  "paso_pp": 5,
+  "escenarios": 1771,
+  "empates": 0,
+  "pesos_base": [
+    40,
+    30,
+    20,
+    10
+  ],
+  "ganadores_base": [
+    "Random Forest"
+  ],
+  "test_oficial_utilizado": false
+}

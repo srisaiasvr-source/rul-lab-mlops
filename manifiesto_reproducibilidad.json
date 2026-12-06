@@ -4,7 +4,7 @@
     "fecha": "2026-11-13T19:55:34.563827",
     "entorno": {
         "python": "3.11.9",
-        "ejecutable_python": "C:\\Users\\isaia\\Downloads\\RUL_Lab_Web_Local\\rul_local_web\\.venv\\Scripts\\python.exe",
+        "ejecutable_python": "python",
         "sistema_operativo": "Windows-10-10.0.26200-SP0",
         "numpy": "2.4.6",
         "pandas": "2.3.3",

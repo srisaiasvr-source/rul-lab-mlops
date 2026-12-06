@@ -1,0 +1,47 @@
+{
+  "id": "20261205_001643_b2bd8f",
+  "fecha_utc": "2026-12-05T05:16:43.714646+00:00",
+  "origen_v31": "20261204_232712_7791cb",
+  "origen_paso4": "20261205_000233_c824e2",
+  "origen_paso5": "20261205_001158_2bc811",
+  "referencia": "RF base",
+  "politica": {
+    "rmse_tolerancia_ciclos": 0.0,
+    "nasa_tolerancia_por_fila": 0.0,
+    "sobreestimacion_tolerancia_pp": 0.0,
+    "mejora_drift_individual_pct": 10.0,
+    "drift_simultaneo_tolerancia_ciclos": 0.0
+  },
+  "politica_exploratoria": true,
+  "fuentes": [
+    {
+      "ruta": "benchmark_v31_resultados/20261204_232712_7791cb/manifiesto.json",
+      "sha256": "cab6c1d635068855f158158b27e27c1123246073c0aabb988b1f540da3e8547f"
+    },
+    {
+      "ruta": "benchmark_v32_paso4_resultados/20261205_000233_c824e2/manifiesto.json",
+      "sha256": "489c01f52e196664ade87db7c73eb7383d1433195e7a367d9b789715bdc896f8"
+    },
+    {
+      "ruta": "benchmark_v32_paso4_resultados/20261205_000233_c824e2/ranking.csv",
+      "sha256": "2e9527662339893159e0240e7cf8db78c52eec88f5b843338cc52d7964261718"
+    },
+    {
+      "ruta": "benchmark_v32_paso4_resultados/20261205_000233_c824e2/drift_agrupado.csv",
+      "sha256": "c60477d2f1112f24008be4aeb620819e8ecdcb4f892653a17a018345e8f12395"
+    },
+    {
+      "ruta": "benchmark_v32_paso5_resultados/20261205_001158_2bc811/manifiesto.json",
+      "sha256": "c1cdd1fdf88cda6ce63a9d4b0ce1f1705fa6d74aed0d4e1607e9a32cc4ad44fb"
+    }
+  ],
+  "sha256_codigo": "02b8b93cad9047cf9eba7a8bb9eec0c3562ef9e32ae3e58647df87bc36afe3b6",
+  "test_oficial_utilizado": false,
+  "promocion_autorizada": false,
+  "requisitos_pendientes": [
+    "Validación independiente con criterios fijados antes de evaluarla",
+    "Revisión humana de riesgo y umbrales",
+    "Entrenamiento final y versionado del modelo candidato",
+    "Verificación de reproducibilidad, SHAP y monitoreo del modelo final"
+  ]
+}

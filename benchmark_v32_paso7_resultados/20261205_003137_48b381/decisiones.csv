@@ -1,0 +1,7 @@
+﻿modelo,decision,criterios_cumplidos,motivos,promocion_autorizada,rmse,nasa_score_por_fila,sobreestimacion_pct,rmse_perturbado_max,simultaneo_rmse_max,no_dominado
+RF V3 multisensor 0.25,BLOQUEADO_POR_REGLAS,4.0,Sobreestimaciones >30 ciclos (%),False,18.56024327992481,13.872241996326633,8.055838301584993,22.64024613341482,35.43998239538076,True
+RF optimizado,BLOQUEADO_POR_REGLAS,3.0,Sobreestimaciones >30 ciclos (%); Peor RMSE individual,False,18.63220393159833,13.93780578023842,7.769860888953517,25.024264383232147,38.69023486685896,False
+RF base,REFERENCIA,,"Referencia, no se evalúa para promoción",False,18.795784898482992,14.064784738897297,7.600213271290776,25.87704100854833,38.84429685084984,False
+RF V3 multisensor 0.50,BLOQUEADO_POR_REGLAS,3.0,RMSE limpio; Sobreestimaciones >30 ciclos (%),False,18.88340409574641,13.833550470917704,8.501769182298483,21.066455836046305,28.329462454961952,True
+RF optimizado + V2,BLOQUEADO_POR_REGLAS,1.0,RMSE limpio; NASA Score por fila; Sobreestimaciones >30 ciclos (%); Peor RMSE individual,False,18.88305633787392,14.141181891414885,8.021908778052445,28.73497814575637,33.194081780235166,False
+RF aumento V2,BLOQUEADO_POR_REGLAS,1.0,RMSE limpio; NASA Score por fila; Sobreestimaciones >30 ciclos (%); Peor RMSE individual,False,19.21600258300849,14.402831675208011,7.852261160389705,30.18686297454657,34.58519471084286,False

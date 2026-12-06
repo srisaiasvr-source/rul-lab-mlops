@@ -1,0 +1,8 @@
+﻿escenario,peso_rmse,peso_nasa_score_por_fila,peso_sobreestimacion_pct,peso_drift_medio_positivo_pct,ganadores,costo_minimo,margen_segundo
+Original 40/30/20/10,40,30,20,10,Random Forest,38.71375811114896,0.7662955818076256
+Pesos iguales,25,25,25,25,Random Forest,46.02730023649919,0.46105299428742796
+Solo RMSE,100,0,0,0,XGBoost,0.0,4.071395246718658
+Solo NASA Score,0,100,0,0,Regresión lineal,0.0,78.01537332189334
+Solo sobreestimación,0,0,100,0,Random Forest,0.0,41.269841269841315
+Solo drift,0,0,0,100,Regresión lineal,0.0,60.1012794913654
+Prioridad precisión 50/30/10/10,50,30,10,10,XGBoost,35.19433940724232,4.051944809448443

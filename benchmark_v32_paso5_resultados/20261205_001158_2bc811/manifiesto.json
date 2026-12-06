@@ -1,0 +1,173 @@
+{
+  "id": "20261205_001158_2bc811",
+  "fecha_utc": "2026-12-05T05:11:59.907504+00:00",
+  "origen_v31": "20261204_232712_7791cb",
+  "origen_paso4": "20261205_000233_c824e2",
+  "fuentes": [
+    {
+      "ruta": "benchmark_v31_resultados/20261204_232712_7791cb/manifiesto.json",
+      "sha256": "cab6c1d635068855f158158b27e27c1123246073c0aabb988b1f540da3e8547f"
+    },
+    {
+      "ruta": "benchmark_v31_resultados/20261204_232712_7791cb/ranking.csv",
+      "sha256": "45adbb1474f60a54c8d097689335550d257b1accfd08d1981663a7a563362cea"
+    },
+    {
+      "ruta": "benchmark_v31_resultados/20261204_232712_7791cb/drift_agrupado.csv",
+      "sha256": "e3c418ef9ebec65e216834bf1cd7e1c4dd955c0db20d4bb32fd502eae0f71bdb"
+    },
+    {
+      "ruta": "benchmark_v32_paso4_resultados/20261205_000233_c824e2/manifiesto.json",
+      "sha256": "489c01f52e196664ade87db7c73eb7383d1433195e7a367d9b789715bdc896f8"
+    },
+    {
+      "ruta": "benchmark_v32_paso4_resultados/20261205_000233_c824e2/ranking.csv",
+      "sha256": "2e9527662339893159e0240e7cf8db78c52eec88f5b843338cc52d7964261718"
+    },
+    {
+      "ruta": "benchmark_v32_paso4_resultados/20261205_000233_c824e2/drift_agrupado.csv",
+      "sha256": "c60477d2f1112f24008be4aeb620819e8ecdcb4f892653a17a018345e8f12395"
+    }
+  ],
+  "sha256_codigo": "981b33a79f9efaf4b2080a2029251285da2387e5418b5b46a7f71fcf19a69658",
+  "sha256_train": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+  "test_oficial_utilizado": false,
+  "objetivos": {
+    "precision_robustez": [
+      "rmse",
+      "rmse_perturbado_max"
+    ],
+    "precision_riesgo_robustez": [
+      "rmse",
+      "nasa_score_por_fila",
+      "sobreestimacion_pct",
+      "rmse_perturbado_max"
+    ],
+    "criterios_v31": [
+      "rmse",
+      "nasa_score_por_fila",
+      "sobreestimacion_pct",
+      "drift_medio_positivo_pct"
+    ],
+    "estres_simultaneo": [
+      "rmse",
+      "simultaneo_rmse_max"
+    ]
+  },
+  "resumen": [
+    {
+      "alcance": "rf",
+      "analisis": "precision_robustez",
+      "objetivos": [
+        "rmse",
+        "rmse_perturbado_max"
+      ],
+      "candidatos": 6,
+      "frontera": [
+        "RF V3 multisensor 0.25",
+        "RF V3 multisensor 0.50"
+      ]
+    },
+    {
+      "alcance": "rf",
+      "analisis": "precision_riesgo_robustez",
+      "objetivos": [
+        "rmse",
+        "nasa_score_por_fila",
+        "sobreestimacion_pct",
+        "rmse_perturbado_max"
+      ],
+      "candidatos": 6,
+      "frontera": [
+        "RF V3 multisensor 0.25",
+        "RF optimizado",
+        "RF base",
+        "RF V3 multisensor 0.50"
+      ]
+    },
+    {
+      "alcance": "rf",
+      "analisis": "criterios_v31",
+      "objetivos": [
+        "rmse",
+        "nasa_score_por_fila",
+        "sobreestimacion_pct",
+        "drift_medio_positivo_pct"
+      ],
+      "candidatos": 6,
+      "frontera": [
+        "RF V3 multisensor 0.25",
+        "RF optimizado",
+        "RF base",
+        "RF V3 multisensor 0.50"
+      ]
+    },
+    {
+      "alcance": "rf",
+      "analisis": "estres_simultaneo",
+      "objetivos": [
+        "rmse",
+        "simultaneo_rmse_max"
+      ],
+      "candidatos": 6,
+      "frontera": [
+        "RF V3 multisensor 0.25",
+        "RF optimizado + V2",
+        "RF V3 multisensor 0.50"
+      ]
+    },
+    {
+      "alcance": "ampliado",
+      "analisis": "precision_robustez",
+      "objetivos": [
+        "rmse",
+        "rmse_perturbado_max"
+      ],
+      "candidatos": 9,
+      "frontera": [
+        "RF V3 multisensor 0.25",
+        "RF V3 multisensor 0.50"
+      ]
+    },
+    {
+      "alcance": "ampliado",
+      "analisis": "precision_riesgo_robustez",
+      "objetivos": [
+        "rmse",
+        "nasa_score_por_fila",
+        "sobreestimacion_pct",
+        "rmse_perturbado_max"
+      ],
+      "candidatos": 9,
+      "frontera": [
+        "RF V3 multisensor 0.25",
+        "RF optimizado",
+        "XGBoost",
+        "Gradient Boosting",
+        "RF base",
+        "RF V3 multisensor 0.50",
+        "Regresión lineal"
+      ]
+    },
+    {
+      "alcance": "ampliado",
+      "analisis": "criterios_v31",
+      "objetivos": [
+        "rmse",
+        "nasa_score_por_fila",
+        "sobreestimacion_pct",
+        "drift_medio_positivo_pct"
+      ],
+      "candidatos": 9,
+      "frontera": [
+        "RF V3 multisensor 0.25",
+        "RF optimizado",
+        "XGBoost",
+        "Gradient Boosting",
+        "RF base",
+        "RF V3 multisensor 0.50",
+        "Regresión lineal"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+﻿referencia,comparador,metrica,diferencia,ic95_inf,ic95_sup,excluye_cero
+Random Forest + aumento V2,Regresión lineal,rmse,-1.7786199637621891,-2.4549938784790135,-1.1139971830071398,True
+Random Forest + aumento V2,Regresión lineal,mae,-2.2299524576808203,-2.85772715563612,-1.6283070809237163,True
+Random Forest + aumento V2,Regresión lineal,nasa_score_por_fila,5.221849297358547,2.3185282841865624,9.043490311827071,True
+Random Forest + aumento V2,Regresión lineal,sobreestimacion_pct,-0.3586835344869366,-1.3324960093590696,0.5799759678336639,False
+Random Forest + aumento V2,Random Forest,rmse,0.4202176845254968,0.2676617297509217,0.5758649003494072,True
+Random Forest + aumento V2,Random Forest,mae,0.3845127338802392,0.274964740483587,0.49338383196705954,True
+Random Forest + aumento V2,Random Forest,nasa_score_por_fila,0.33804693631072347,-0.44059351035007877,0.9507180083033476,False
+Random Forest + aumento V2,Random Forest,sobreestimacion_pct,0.25204788909892883,0.023612193849599804,0.49701690315264024,True
+Random Forest + aumento V2,Gradient Boosting,rmse,0.44933894091134974,0.2476608675983166,0.662075311192488,True
+Random Forest + aumento V2,Gradient Boosting,mae,0.4199061805387956,0.2800998567675269,0.5647041809962287,True
+Random Forest + aumento V2,Gradient Boosting,nasa_score_por_fila,1.1480040737176154,0.45870471975014065,1.9323132340649967,True
+Random Forest + aumento V2,Gradient Boosting,sobreestimacion_pct,-0.2811303378411134,-0.5636734847203768,-0.009385334186294723,True
+Random Forest + aumento V2,XGBoost,rmse,0.5438978195451192,0.3493778581193377,0.7479423036468241,True
+Random Forest + aumento V2,XGBoost,mae,0.5865079464700802,0.44910998385114664,0.7275260052164225,True
+Random Forest + aumento V2,XGBoost,nasa_score_por_fila,0.887975965194002,0.22527655789830464,1.5474016653143536,True
+Random Forest + aumento V2,XGBoost,sobreestimacion_pct,-0.009694149580727895,-0.23491528046106694,0.21480523977186655,False

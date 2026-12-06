@@ -1,0 +1,65 @@
+{
+  "expediente": "benchmark_v32_paso7_resultados/20261205_003137_48b381",
+  "historico": "benchmark_resultados/20261204_225736_9e9aee",
+  "hash_expediente": "5fbbabe7924e596ad1798a58aaa2bde0d947d29b338339f0581c79417c7abb5f",
+  "codigo": {
+    "benchmark_fd001.py": "001587ed11333e348156da9ec7b6af705a73dcf229c82df36d04ebde1aa95f51",
+    "benchmark_v31.py": "e0f89ec8d8fef95b52de6e96f3ab526ae946ec9a7010a98e69fde8398b406dfa",
+    "comparacion_pareada_v32.py": "abafef94bd0f8f51c28084f7329f0b3e4fa312c18ea7e9f6922d8b57092acf29",
+    "sensibilidad_multicriterio_v32.py": "2113272f08ba9d99a6ca3fa891695d818020b505d985e06f665a973569dbf60e",
+    "optimizacion_v32.py": "c617815d0f7645e6f2f02962ada92d112d5c553ee0aaaf934804eace6f532261",
+    "multisensor_v32.py": "6b629d3627b776fcc379e7aa1a341b91c1581de7f8be19b8a9ff36629723cee2",
+    "pareto_v32.py": "981b33a79f9efaf4b2080a2029251285da2387e5418b5b46a7f71fcf19a69658",
+    "gobernanza_v32.py": "02b8b93cad9047cf9eba7a8bb9eec0c3562ef9e32ae3e58647df87bc36afe3b6",
+    "consolidar_v32.py": "d0affe41a0f846500ee4c611415486a06ab8ecf1fe17e90827e1cbd005aa05c3"
+  },
+  "train_sha": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+  "features": [
+    "op_setting_1",
+    "op_setting_2",
+    "sensor_2",
+    "sensor_3",
+    "sensor_4",
+    "sensor_6",
+    "sensor_7",
+    "sensor_8",
+    "sensor_9",
+    "sensor_11",
+    "sensor_12",
+    "sensor_13",
+    "sensor_14",
+    "sensor_15",
+    "sensor_17",
+    "sensor_20",
+    "sensor_21"
+  ],
+  "versiones_actuales": {
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "sklearn": "1.9.1",
+    "xgboost": "3.2.0"
+  },
+  "diferencias_versiones": {
+    "0": {},
+    "1": {},
+    "2": {},
+    "3": {},
+    "4": {},
+    "5": {},
+    "6": {}
+  },
+  "archivos_originales_verificados": 76,
+  "etapas": {
+    "0": "20261205_230235_b2d443",
+    "1": "20261205_234346_f2c0c4",
+    "2": "20261205_234348_6ce9bc",
+    "3": "20261205_234351_5df350",
+    "4": "20261205_235320_4f8cd2",
+    "5": "20261205_235808_0b1193",
+    "6": "20261205_235810_45d48c",
+    "7": "20261205_235811_e780bb",
+    "historico": "20261205_235833_9159d6"
+  },
+  "fecha_utc": "2026-12-06T04:02:15.318114+00:00"
+}

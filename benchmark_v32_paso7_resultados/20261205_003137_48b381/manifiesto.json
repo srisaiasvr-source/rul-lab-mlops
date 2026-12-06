@@ -1,0 +1,49 @@
+{
+  "id": "20261205_003137_48b381",
+  "fecha_utc": "2026-12-05T05:31:37.297438+00:00",
+  "origen_v31": "20261204_232712_7791cb",
+  "origenes": [
+    {
+      "etapa": 0,
+      "id": "20261204_232712_7791cb",
+      "sha256_manifiesto": "cab6c1d635068855f158158b27e27c1123246073c0aabb988b1f540da3e8547f"
+    },
+    {
+      "etapa": 1,
+      "id": "20261204_234028_cadc24",
+      "sha256_manifiesto": "db8dabb6f4f9809116c1dea41c5a713abfb3f86b61647b96f5b9b66bdf6be94a"
+    },
+    {
+      "etapa": 2,
+      "id": "20261204_234335_dfe103",
+      "sha256_manifiesto": "b668c7650aa62583cc319fdade9f05e6fb8625269fec008b85a14d44b0eecba9"
+    },
+    {
+      "etapa": 3,
+      "id": "20261204_234746_f2328e",
+      "sha256_manifiesto": "c7dfa929c4ff4ab4c56ce67d93df6dfef49aa86d6fa2853edcf8babbbb0f72d9"
+    },
+    {
+      "etapa": 4,
+      "id": "20261205_000233_c824e2",
+      "sha256_manifiesto": "489c01f52e196664ade87db7c73eb7383d1433195e7a367d9b789715bdc896f8"
+    },
+    {
+      "etapa": 5,
+      "id": "20261205_001158_2bc811",
+      "sha256_manifiesto": "c1cdd1fdf88cda6ce63a9d4b0ce1f1705fa6d74aed0d4e1607e9a32cc4ad44fb"
+    },
+    {
+      "etapa": 6,
+      "id": "20261205_001643_b2bd8f",
+      "sha256_manifiesto": "5cad1f6924fb0756064207727dedca1d93967581d483d96dbe14b89bf3c82034"
+    }
+  ],
+  "elegibles": 0,
+  "bloqueados": 5,
+  "referencia": "RF base",
+  "promocion_autorizada": false,
+  "test_oficial_utilizado": false,
+  "alcance": "OOF retrospectivo FD001; expediente documental, no validación independiente",
+  "codigo_sha256": "d0affe41a0f846500ee4c611415486a06ab8ecf1fe17e90827e1cbd005aa05c3"
+}

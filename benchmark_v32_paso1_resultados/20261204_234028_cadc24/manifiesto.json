@@ -1,0 +1,14 @@
+{
+  "fuente": "benchmark_v31_resultados/20261204_232712_7791cb",
+  "fuente_id": "20261204_232712_7791cb",
+  "sha256_oof": "fa22f342c49eeafb429320c6357e7022f1a284ee9cdc0a8af17e54a86fb136d0",
+  "sha256_manifiesto": "cab6c1d635068855f158158b27e27c1123246073c0aabb988b1f540da3e8547f",
+  "sha256_codigo": "abafef94bd0f8f51c28084f7329f0b3e4fa312c18ea7e9f6922d8b57092acf29",
+  "fecha_utc": "2026-12-05T04:40:28.483651+00:00",
+  "bootstrap": 10000,
+  "seed": 42,
+  "motores": 100,
+  "filas_por_modelo": 20631,
+  "comparaciones": 10,
+  "test_oficial_utilizado": false
+}

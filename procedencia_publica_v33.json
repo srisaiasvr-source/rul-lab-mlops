@@ -1,0 +1,109 @@
+{
+  "tipo": "Copia documental derivada; no es el expediente original registrado en MLflow",
+  "originales_intactos": true,
+  "archivos_inventariados": 76,
+  "comprobaciones": 34,
+  "cambios": [
+    {
+      "archivo": "benchmark_resultados/20261204_225736_9e9aee/manifiesto.json",
+      "sha256_original": "7c608e2512988fd9b149e4d21b5dd10e9cc2c38cd983916a643d098d63a8b2d4",
+      "sha256_publico": "55479cf492efe11802206374c2000c0f0ed4d490f4f2016309ce8dffdce3d469"
+    },
+    {
+      "archivo": "benchmark_v31_resultados/20261204_232712_7791cb/manifiesto.json",
+      "sha256_original": "f6354a9da11ead62389f7d81d1261cd21f94972f436a82fec3459afafc95f641",
+      "sha256_publico": "cab6c1d635068855f158158b27e27c1123246073c0aabb988b1f540da3e8547f"
+    },
+    {
+      "archivo": "benchmark_v32_paso1_resultados/20261204_234028_cadc24/manifiesto.json",
+      "sha256_original": "44df3e375dcec41b9afc5aa4901b8081c202580bf9d8734e7ca985cea4aa166f",
+      "sha256_publico": "db8dabb6f4f9809116c1dea41c5a713abfb3f86b61647b96f5b9b66bdf6be94a"
+    },
+    {
+      "archivo": "benchmark_v32_paso2_resultados/20261204_234335_dfe103/manifiesto.json",
+      "sha256_original": "3620444a305ac9b580bd2d2d55c61f47db05ef77363a9c9cb50fefd024444af0",
+      "sha256_publico": "b668c7650aa62583cc319fdade9f05e6fb8625269fec008b85a14d44b0eecba9"
+    },
+    {
+      "archivo": "benchmark_v32_paso3_resultados/20261204_234746_f2328e/manifiesto.json",
+      "sha256_original": "330002a41441eedfddad50dade89f3f7013e84e0c21f3c46ff774b40c95a035d",
+      "sha256_publico": "c7dfa929c4ff4ab4c56ce67d93df6dfef49aa86d6fa2853edcf8babbbb0f72d9"
+    },
+    {
+      "archivo": "benchmark_v32_paso4_resultados/20261205_000233_c824e2/manifiesto.json",
+      "sha256_original": "3c41d327afb1a77359a83a3566a4e6f76cadd01900c58f0a49511d234071db89",
+      "sha256_publico": "489c01f52e196664ade87db7c73eb7383d1433195e7a367d9b789715bdc896f8"
+    },
+    {
+      "archivo": "benchmark_v32_paso5_resultados/20261205_001158_2bc811/manifiesto.json",
+      "sha256_original": "0cd20a0bd163a5b48e28d4d4df7a7f782f1988eb593dbb163c98fca28f95dd2a",
+      "sha256_publico": "c1cdd1fdf88cda6ce63a9d4b0ce1f1705fa6d74aed0d4e1607e9a32cc4ad44fb"
+    },
+    {
+      "archivo": "benchmark_v32_paso6_resultados/20261205_001643_b2bd8f/manifiesto.json",
+      "sha256_original": "472a707f4ae4974b72f10371990085b260744e8ac94e194ff063b0bb06c50740",
+      "sha256_publico": "5cad1f6924fb0756064207727dedca1d93967581d483d96dbe14b89bf3c82034"
+    },
+    {
+      "archivo": "benchmark_v32_paso7_resultados/20261205_003137_48b381/evidencias/00_20261204_232712_7791cb/manifiesto.json",
+      "sha256_original": "f6354a9da11ead62389f7d81d1261cd21f94972f436a82fec3459afafc95f641",
+      "sha256_publico": "cab6c1d635068855f158158b27e27c1123246073c0aabb988b1f540da3e8547f"
+    },
+    {
+      "archivo": "benchmark_v32_paso7_resultados/20261205_003137_48b381/evidencias/01_20261204_234028_cadc24/manifiesto.json",
+      "sha256_original": "44df3e375dcec41b9afc5aa4901b8081c202580bf9d8734e7ca985cea4aa166f",
+      "sha256_publico": "db8dabb6f4f9809116c1dea41c5a713abfb3f86b61647b96f5b9b66bdf6be94a"
+    },
+    {
+      "archivo": "benchmark_v32_paso7_resultados/20261205_003137_48b381/evidencias/02_20261204_234335_dfe103/manifiesto.json",
+      "sha256_original": "3620444a305ac9b580bd2d2d55c61f47db05ef77363a9c9cb50fefd024444af0",
+      "sha256_publico": "b668c7650aa62583cc319fdade9f05e6fb8625269fec008b85a14d44b0eecba9"
+    },
+    {
+      "archivo": "benchmark_v32_paso7_resultados/20261205_003137_48b381/evidencias/03_20261204_234746_f2328e/manifiesto.json",
+      "sha256_original": "330002a41441eedfddad50dade89f3f7013e84e0c21f3c46ff774b40c95a035d",
+      "sha256_publico": "c7dfa929c4ff4ab4c56ce67d93df6dfef49aa86d6fa2853edcf8babbbb0f72d9"
+    },
+    {
+      "archivo": "benchmark_v32_paso7_resultados/20261205_003137_48b381/evidencias/04_20261205_000233_c824e2/manifiesto.json",
+      "sha256_original": "3c41d327afb1a77359a83a3566a4e6f76cadd01900c58f0a49511d234071db89",
+      "sha256_publico": "489c01f52e196664ade87db7c73eb7383d1433195e7a367d9b789715bdc896f8"
+    },
+    {
+      "archivo": "benchmark_v32_paso7_resultados/20261205_003137_48b381/evidencias/05_20261205_001158_2bc811/manifiesto.json",
+      "sha256_original": "0cd20a0bd163a5b48e28d4d4df7a7f782f1988eb593dbb163c98fca28f95dd2a",
+      "sha256_publico": "c1cdd1fdf88cda6ce63a9d4b0ce1f1705fa6d74aed0d4e1607e9a32cc4ad44fb"
+    },
+    {
+      "archivo": "benchmark_v32_paso7_resultados/20261205_003137_48b381/evidencias/06_20261205_001643_b2bd8f/manifiesto.json",
+      "sha256_original": "472a707f4ae4974b72f10371990085b260744e8ac94e194ff063b0bb06c50740",
+      "sha256_publico": "5cad1f6924fb0756064207727dedca1d93967581d483d96dbe14b89bf3c82034"
+    },
+    {
+      "archivo": "benchmark_v32_paso7_resultados/20261205_003137_48b381/expediente_v32.zip",
+      "sha256_original": "0af69c5e821b34616733851da702c363735da7fe030a28d1dbcd7bf59a1b2c99",
+      "sha256_publico": "e6ddf65fa242c560ae3a00fcb98e8ab880654864b0cc6c4f6f4d8daae48eb50f"
+    },
+    {
+      "archivo": "benchmark_v32_paso7_resultados/20261205_003137_48b381/informe_consolidado.md",
+      "sha256_original": "977c32feb9ab8303edd806ca1e560b593d013a3aa0333bc1b458fdc5ba044160",
+      "sha256_publico": "6a18eff838d38b54f25855157784c29b4ed62a2774ba1b9c90f1b03bba22c502"
+    },
+    {
+      "archivo": "benchmark_v32_paso7_resultados/20261205_003137_48b381/inventario_sha256.csv",
+      "sha256_original": "e40816571c7f08f1e256549a686526e6aacfc09500d81cadf96e318aa99c061c",
+      "sha256_publico": "0be8a65e4f98655a37572f40775cc2fea33ef2cbca60c44581fae6a730cd7d8a"
+    },
+    {
+      "archivo": "benchmark_v32_paso7_resultados/20261205_003137_48b381/manifiesto.json",
+      "sha256_original": "379f048faf4daa89714e4d93841f689c1c7d9ba1f339e354609a744b843ae1cb",
+      "sha256_publico": "5fbbabe7924e596ad1798a58aaa2bde0d947d29b338339f0581c79417c7abb5f"
+    },
+    {
+      "archivo": "reproduccion_desde_cero/reproduccion.json",
+      "sha256_original": "8db6ca27666af6ebd06927fe32f1685c5e8ecdcbb63076dc220544f5b9e773f7",
+      "sha256_publico": "99f8bd64f4ab8d79cf005ce59d221b9e2510469845d315de6d0795ea3c9ec842"
+    }
+  ],
+  "alcance_replica": "Informe CSV y manifiestos de cierre; no contiene las predicciones ni ejecuciones completas de la réplica. No reanudar aquí."
+}

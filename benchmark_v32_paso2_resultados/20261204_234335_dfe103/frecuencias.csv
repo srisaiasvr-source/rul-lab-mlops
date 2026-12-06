@@ -1,0 +1,6 @@
+﻿modelo,victorias_unicas,primer_lugar_incluye_empates,cuota_fraccionaria_pct
+Regresión lineal,781,781,44.099378881987576
+Random Forest,652,652,36.815358554488995
+XGBoost,334,334,18.85940146809712
+Gradient Boosting,4,4,0.2258610954263128
+Random Forest + aumento V2,0,0,0.0
